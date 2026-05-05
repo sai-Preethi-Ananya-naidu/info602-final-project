@@ -1,0 +1,4 @@
+urban_intensity_group,locality_year_records,avg_urban_crash_ratio,avg_urban_crashes,avg_overdose_ed_rate,avg_overdose_ed_count
+Low,305,0.0535,30.7,47.57,55.16
+Medium,50,0.5654,641.42,55.58,144.36
+High,80,0.9885,2560.3,55.02,409.59
